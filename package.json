@@ -1,0 +1,32 @@
+{
+  "name": "qc-quiz",
+  "private": true,
+  "version": "2.1.0",
+  "type": "module",
+  "description": "Quantum Code Club \u2014 Scientific Showpiece Quiz (Bilingual EN/AR)",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/ensure-logo.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "postinstall": "node scripts/ensure-logo.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^5.2.5",
+    "@fontsource/space-grotesk": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "canvas-confetti": "^1.9.3",
+    "framer-motion": "^12.23.12",
+    "lucide-react": "0.546.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.2.2",
+    "vite": "^7.1.12"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
